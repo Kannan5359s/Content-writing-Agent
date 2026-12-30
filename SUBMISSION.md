@@ -1,8 +1,6 @@
 # ContentFlow AI
 Multi-Agent Editorial Intelligence Studio
 
-GitHub repository:  
-https://github.com/Kawin13/ContentFlow-AI-
 
 Final commit:  
 `4d824363dde814ea1131c97cafad5456b2e55805`

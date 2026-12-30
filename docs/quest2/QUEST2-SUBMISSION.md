@@ -1,7 +1,7 @@
 # Nexlevr Advanced Quest 2 — Agent Stress Testing Submission
 
 **Project**: ContentFlow AI — Multi-Agent Editorial Studio  
-**Repository**: https://github.com/Kawin13/ContentFlow-AI-  
+
 **Baseline Commit**: `3ed6184` (Quest 1 preserved intact)
 
 ## 1. What Was Stress-Tested
