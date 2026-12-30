@@ -1,0 +1,17 @@
+{
+  "run_id": "q2_live_bad_tavily",
+  "status": "completed_with_warnings",
+  "research_status": "unavailable",
+  "research_errors_count": 2,
+  "research_errors_sample": [
+    "Query 'average COP cold climate heat pump -13F NEEP data': Tavily authentication failed. Verify TAVILY_API_KEY in backend/.env."
+  ],
+  "sources_count": 0,
+  "llm_raw_decision": "needs_revision",
+  "final_decision": "needs_revision",
+  "overall_score": 6.95,
+  "factual_grounding_score": 4.0,
+  "guardrail_overrides": [],
+  "unrecognized_urls": [],
+  "key_leaked_in_output": false
+}
